@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import Link from 'next/link'
 import ServicePageLayout from '@/components/ServicePageLayout'
 
 export const metadata: Metadata = {
@@ -148,7 +149,12 @@ export default function VirtualEventProduction() {
         <p>
           Combine physical and virtual attendance for maximum reach. We produce engaging experiences 
           for both in-person and remote audiences, ensuring virtual attendees feel as included and 
-          engaged as those in the room.
+          engaged as those in the room. When the venue also needs a broadcast feed for people who 
+          cannot attend at all, our{' '}
+          <Link href="/live-streaming-bahrain" className="text-film-gold hover:underline">
+            live streaming service in Bahrain
+          </Link>{' '}
+          handles the cameras, switching and delivery to the platform.
         </p>
 
         <h2>What Sets Our Virtual Events Apart</h2>
