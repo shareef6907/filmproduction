@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import Link from 'next/link'
 import ServicePageLayout from '@/components/ServicePageLayout'
 import VideoHero from '@/components/VideoHero'
 
@@ -150,7 +151,11 @@ export default function EventVideography() {
           Extend your event's reach beyond the physical venue with professional live streaming. We provide 
           multi-camera streaming with professional switching, graphics overlays, and reliable connectivity. 
           Stream to any platform—YouTube, Facebook, LinkedIn, or your own website—with broadcast-quality 
-          production values.
+          production values. Our{' '}
+          <Link href="/live-streaming-bahrain" className="text-film-gold hover:underline">
+            live streaming service in Bahrain
+          </Link>{' '}
+          covers the venue setup, redundancy and rehearsal behind a broadcast that runs live.
         </p>
 
         <h2>What We Deliver</h2>
