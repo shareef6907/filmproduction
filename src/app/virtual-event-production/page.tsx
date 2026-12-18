@@ -3,8 +3,8 @@ import Link from 'next/link'
 import ServicePageLayout from '@/components/ServicePageLayout'
 
 export const metadata: Metadata = {
-  title: 'Virtual Event Production Bahrain | Online Event Services',
-  description: 'Professional virtual event production in Bahrain. Virtual conferences, online summits, webinars, virtual trade shows, and remote event production with engaging digital experiences.',
+  title: 'Virtual Event Production Bahrain',
+  description: 'Virtual event production in Bahrain for online conferences, webinars and summits, with remote production and reliable live streaming.',
   keywords: ['virtual event production bahrain', 'online event bahrain', 'virtual conference bahrain', 'webinar production bahrain', 'digital event bahrain'],
   openGraph: {
     title: 'Virtual Event Production Bahrain | Film Production Bahrain',
