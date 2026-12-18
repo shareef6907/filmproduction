@@ -2,8 +2,8 @@ import { Metadata } from 'next'
 import ServicePageLayout from '@/components/ServicePageLayout'
 
 export const metadata: Metadata = {
-  title: 'Healthcare & Medical Video Production Bahrain | Hospital Videos',
-  description: 'Professional healthcare and medical video production in Bahrain. Hospital promotional videos, patient education, doctor profiles, medical procedure videos, and healthcare marketing content.',
+  title: 'Healthcare Video Production Bahrain',
+  description: 'Healthcare and medical video production in Bahrain for hospitals and clinics, including patient education, doctor profiles and procedure films.',
   keywords: ['healthcare video production bahrain', 'medical video bahrain', 'hospital video bahrain', 'doctor video bahrain', 'patient education video bahrain'],
   openGraph: {
     title: 'Healthcare & Medical Video Production Bahrain | Film Production Bahrain',

@@ -4,8 +4,8 @@ import ServicePageLayout from '@/components/ServicePageLayout'
 import VideoHero from '@/components/VideoHero'
 
 export const metadata: Metadata = {
-  title: 'Real Estate Video Tours Bahrain | Property Walkthroughs & Virtual Tours',
-  description: 'Professional real estate video tours in Bahrain. Property walkthroughs, virtual tours, and listing videos that sell properties faster. For agents, developers, and property owners.',
+  title: 'Real Estate Video Bahrain',
+  description: 'Real estate video production in Bahrain for property walkthroughs, virtual tours and listing films made for agents, developers and owners.',
   keywords: ['real estate video bahrain', 'property video bahrain', 'virtual tour bahrain', 'property walkthrough video', 'real estate videography bahrain'],
   openGraph: {
     title: 'Real Estate Video Tours Bahrain | Film Production Bahrain',

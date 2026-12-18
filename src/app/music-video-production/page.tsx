@@ -3,8 +3,8 @@ import ServicePageLayout from '@/components/ServicePageLayout'
 import VideoHero from '@/components/VideoHero'
 
 export const metadata: Metadata = {
-  title: 'Music Video Production Bahrain | Artists & Bands',
-  description: 'Creative music video production in Bahrain. Bring your artistic vision to life with cinematic music videos, performance films, and artist content. Professional production for local and international artists.',
+  title: 'Music Video Production Bahrain',
+  description: 'Creative music video production in Bahrain for performance films and concept videos, shot with cinematic lighting and edited to a release-ready finish.',
   keywords: ['music video production bahrain', 'music video director bahrain', 'artist video bahrain', 'band video production bahrain', 'mv production bahrain'],
   openGraph: {
     title: 'Music Video Production Bahrain | Film Production Bahrain',

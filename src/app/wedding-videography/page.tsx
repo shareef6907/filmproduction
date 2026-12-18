@@ -3,8 +3,8 @@ import ServicePageLayout from '@/components/ServicePageLayout'
 import VideoHero from '@/components/VideoHero'
 
 export const metadata: Metadata = {
-  title: 'Wedding Videography Bahrain | Cinematic Wedding Films',
-  description: 'Cinematic wedding videography in Bahrain. Capture your special day with beautiful wedding films, engagement videos, and highlight reels. Experienced wedding videographers for ceremonies across Bahrain and the GCC.',
+  title: 'Wedding Videography Bahrain',
+  description: 'Cinematic wedding videography in Bahrain covering ceremonies, engagement films and highlight reels, with coverage across Bahrain.',
   keywords: ['wedding videography bahrain', 'wedding video bahrain', 'wedding videographer bahrain', 'wedding film bahrain', 'engagement video bahrain'],
   openGraph: {
     title: 'Wedding Videography Bahrain | Film Production Bahrain',

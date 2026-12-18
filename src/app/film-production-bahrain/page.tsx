@@ -5,7 +5,7 @@ import VideoHero from '@/components/VideoHero'
 
 export const metadata: Metadata = {
   title: 'Film Production Company Bahrain',
-  description: 'Film production company in Bahrain for brand films, documentaries, TV commercials and music videos. Scripting, cinematography, editing and colour grading in one team.',
+  description: 'Film production company in Bahrain for brand films, documentaries, TV commercials and music videos, from scripting through colour grading.',
   keywords: ['film production company in bahrain', 'film production bahrain', 'film company in bahrain', 'film production services bahrain', 'cinematic film production bahrain', 'film producers bahrain', 'bahrain film production company'],
   openGraph: {
     title: 'Film Production Company Bahrain | Film Production Bahrain',

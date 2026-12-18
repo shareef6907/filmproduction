@@ -2,8 +2,8 @@ import { Metadata } from 'next'
 import ServicePageLayout from '@/components/ServicePageLayout'
 
 export const metadata: Metadata = {
-  title: 'Social Media Video Production Bahrain | Reels, TikTok & Shorts',
-  description: 'Professional social media video production in Bahrain. Instagram Reels, TikTok videos, YouTube Shorts, Facebook content, and LinkedIn videos. Engaging content that grows your following.',
+  title: 'Social Media Video Bahrain',
+  description: 'Social media video production in Bahrain for Instagram Reels, TikTok, YouTube Shorts and LinkedIn, edited to the format each platform expects.',
   keywords: ['social media video bahrain', 'instagram reels bahrain', 'tiktok video production bahrain', 'social media content bahrain', 'video content creator bahrain'],
   openGraph: {
     title: 'Social Media Video Production Bahrain | Film Production Bahrain',

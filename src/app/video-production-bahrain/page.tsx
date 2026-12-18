@@ -4,8 +4,8 @@ import ServicePageLayout from '@/components/ServicePageLayout'
 import VideoHero from '@/components/VideoHero'
 
 export const metadata: Metadata = {
-  title: 'Video Production Bahrain | Professional Video Services Kingdom-Wide',
-  description: 'Video production Bahrain: full-service filming, post-production, drone-free cinematography, and delivery. From corporate videos to commercials, we produce in Bahrain and across the GCC.',
+  title: 'Video Production Bahrain',
+  description: 'Video production in Bahrain for corporate films, commercials and events, covering scripting, cinematography, editing and colour grading in one team.',
   keywords: ['video production bahrain', 'video production company bahrain', 'professional video production bahrain', 'corporate video bahrain', 'commercial video bahrain', 'filming in bahrain'],
   openGraph: {
     title: 'Video Production Bahrain | Film Production Bahrain',
