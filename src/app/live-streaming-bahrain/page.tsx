@@ -3,7 +3,7 @@ import Link from 'next/link'
 import ServicePageLayout from '@/components/ServicePageLayout'
 
 export const metadata: Metadata = {
-  title: 'Live Streaming Bahrain | Professional Livestream',
+  title: 'Live Streaming Services Bahrain',
   description:
     'Professional live streaming in Bahrain: multi-camera webcasts, hybrid events, simulcasting to YouTube and Facebook Live, and reliable delivery.',
   keywords: ['live streaming bahrain', 'livestream production bahrain', 'webcast bahrain', 'virtual event streaming bahrain', 'facebook live bahrain'],

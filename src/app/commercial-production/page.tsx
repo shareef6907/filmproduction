@@ -4,8 +4,8 @@ import ServicePageLayout from '@/components/ServicePageLayout'
 import VideoHero from '@/components/VideoHero'
 
 export const metadata: Metadata = {
-  title: 'Commercial Production Bahrain | TV Commercials & Brand Films',
-  description: 'Award-winning commercial production in Bahrain. TV commercials, social media ads, brand films, and advertising campaigns. Cinematic quality that captivates audiences.',
+  title: 'Commercial Production Bahrain',
+  description: 'Award-winning commercial production in Bahrain. TV commercials, social media ads, brand films and advertising campaigns with cinematic quality.',
   keywords: ['commercial production bahrain', 'tv commercial bahrain', 'tvc production bahrain', 'advertising video bahrain', 'brand film bahrain', 'social media ads bahrain'],
   openGraph: {
     title: 'Commercial Production Bahrain | Film Production Bahrain',

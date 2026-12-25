@@ -2,8 +2,8 @@ import { Metadata } from 'next'
 import ServicePageLayout from '@/components/ServicePageLayout'
 
 export const metadata: Metadata = {
-  title: 'Animation & Motion Graphics Bahrain | 2D & 3D Animation Services',
-  description: 'Professional animation and motion graphics production in Bahrain. 2D animation, 3D animation, logo animation, explainer animations, and animated infographics for businesses.',
+  title: 'Animation & Motion Graphics Bahrain',
+  description: 'Professional animation and motion graphics production in Bahrain. 2D and 3D animation, logo animation and animated infographics for businesses.',
   keywords: ['animation bahrain', 'motion graphics bahrain', '2d animation bahrain', '3d animation bahrain', 'animated video bahrain', 'logo animation bahrain'],
   openGraph: {
     title: 'Animation & Motion Graphics Bahrain | Film Production Bahrain',

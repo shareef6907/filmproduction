@@ -4,8 +4,8 @@ import ServicePageLayout from '@/components/ServicePageLayout'
 import VideoHero from '@/components/VideoHero'
 
 export const metadata: Metadata = {
-  title: 'Event Videography Bahrain | Conferences, Galas & Corporate Events',
-  description: 'Professional event videography in Bahrain. Corporate events, conferences, galas, product launches, and live streaming. Capture every moment with cinematic quality.',
+  title: 'Event Videography Bahrain',
+  description: 'Professional event videography in Bahrain. Corporate events, conferences, galas, product launches and live streaming captured with cinematic quality.',
   keywords: ['event videography bahrain', 'corporate event video bahrain', 'conference videography bahrain', 'gala video production bahrain', 'live streaming bahrain'],
   openGraph: {
     title: 'Event Videography Bahrain | Film Production Bahrain',
