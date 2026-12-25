@@ -3,8 +3,8 @@ import ServicePageLayout from '@/components/ServicePageLayout'
 import VideoHero from '@/components/VideoHero'
 
 export const metadata: Metadata = {
-  title: 'Restaurant Video Production Bahrain | Food Cinematography & Promos',
-  description: 'Professional restaurant video production in Bahrain. Mouthwatering food cinematography, restaurant promos, menu videos, and social media content that drive bookings.',
+  title: 'Restaurant Video Production Bahrain',
+  description: 'Professional restaurant video production in Bahrain. Food cinematography, restaurant promos, menu videos and social content that drive bookings.',
   keywords: ['restaurant video bahrain', 'food video production bahrain', 'food cinematography bahrain', 'restaurant promo video bahrain', 'menu video bahrain'],
   openGraph: {
     title: 'Restaurant Video Production Bahrain | Film Production Bahrain',

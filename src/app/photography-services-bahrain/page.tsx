@@ -2,8 +2,8 @@ import { Metadata } from 'next'
 import ServicePageLayout from '@/components/ServicePageLayout'
 
 export const metadata: Metadata = {
-  title: 'Photography Services Bahrain | Professional Commercial Photography',
-  description: 'Professional photography services in Bahrain. Commercial photography, corporate headshots, product photography, event photography, and professional photo shoots for businesses.',
+  title: 'Photography Services Bahrain',
+  description: 'Professional photography services in Bahrain. Commercial photography, corporate headshots, product photography and event photography for businesses.',
   keywords: ['photography services bahrain', 'commercial photography bahrain', 'corporate photography bahrain', 'product photography bahrain', 'professional photographer bahrain'],
   openGraph: {
     title: 'Photography Services Bahrain | Film Production Bahrain',
