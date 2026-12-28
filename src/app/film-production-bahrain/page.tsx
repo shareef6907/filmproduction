@@ -4,11 +4,11 @@ import ServicePageLayout from '@/components/ServicePageLayout'
 import VideoHero from '@/components/VideoHero'
 
 export const metadata: Metadata = {
-  title: 'Film Production Company Bahrain',
-  description: 'Film production company in Bahrain for brand films, documentaries, TV commercials and music videos, from scripting through colour grading.',
+  title: 'Local Film Crew for Overseas Producers',
+  description: 'Plan a Bahrain shoot with a local crew. Get a quote for interviews, supporting footage, documentaries and commercials, with camera files or a finished edit.',
   keywords: ['film production company in bahrain', 'film production bahrain', 'film company in bahrain', 'film production services bahrain', 'cinematic film production bahrain', 'film producers bahrain', 'bahrain film production company'],
   openGraph: {
-    title: 'Film Production Company Bahrain | Film Production Bahrain',
+    title: 'Book a Local Film Crew in Bahrain | Premiera Live',
     description: 'Film production in Bahrain: brand films, documentaries, TV commercials and music videos. Scripting, filming, post-production and delivery from one team.',
     url: 'https://www.filmproductionbahrain.com/film-production-bahrain',
     type: 'website',
@@ -85,7 +85,8 @@ const serviceSchema = {
   '@type': 'Service',
   name: 'Film Production Bahrain',
   provider: {
-    '@type': 'VideoProductionCompany',
+    '@type': 'Organization',
+    '@id': 'https://www.filmproductionbahrain.com/#organization',
     name: 'Film Production Bahrain',
     url: 'https://www.filmproductionbahrain.com',
   },
@@ -110,26 +111,29 @@ export default function FilmProductionBahrain() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
       />
       <ServicePageLayout
-        title="Film Production Company in Bahrain"
-        subtitle="Cinematic Film Production"
+        title="Book a Local Film Crew in Bahrain"
+        subtitle="Production support for international teams"
         heroDescription="Narrative films for brands, organisations and artists. Scripted, shot and finished in Bahrain by one team that carries the project from the first brief to the final colour grade."
         faqs={faqs}
         crossLinks={crossLinks}
       >
-        <h2>What a Film Production Company in Bahrain Should Actually Deliver</h2>
+        <h2>How to brief a Bahrain crew from overseas</h2>
         <p>
-          When clients search for a film production company in Bahrain, they are usually not looking for
-          someone to press record. They are looking for a partner who can take an idea that is still half
-          formed, turn it into a script, shoot it properly on a real schedule, and hand back a finished film
-          that holds up on a large screen and on a phone. That means the whole chain has to be covered: the
-          writing, the photography, the lighting, the sound, the edit, and the grade.
+          Start with the moment you cannot afford to miss. For an executive interview, that might be
+          a 30-minute window between meetings. For an exhibition, it might be a product unveiling
+          while your spokesperson is meeting visitors at another stand. Tell us which moments overlap
+          so we can quote the right number of cameras and operators.
         </p>
+        <h3>What to include in your first message</h3>
+        <ul>
+          <li>Send the date, venue, access times and your on-site contact. Flag any areas where filming needs approval.</li>
+          <li>Share your interview questions, preferred language, shot list and a reference frame if we are matching an existing series.</li>
+          <li>For footage delivery, specify frame rate, colour profile, audio tracks, file transfer method and deadline with time zone.</li>
+          <li>For a finished film, include the target length, screen format, voice-over language and any cutdowns you need.</li>
+        </ul>
         <p>
-          Film Production Bahrain is a Manama-based production company working in that way. We shoot on
-          cinema cameras rather than consumer equipment, we plan shoot days properly instead of treating
-          them as an improvised exercise, and our post-production is in-house, so the people who filmed your
-          film are the people who finish it. We are part of Premiera Live, which means photography,
-          animation and event production sit alongside film work under the same roof.
+          <Link href="/#work" className="text-film-gold hover:underline">Watch our film production work in Bahrain</Link>
+          {' '}or <Link href="/#contact" className="text-film-gold hover:underline">request a shoot estimate</Link>.
         </p>
 
         <h2>Film Production and Video Production: Where the Difference Matters</h2>

@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import Hero from '@/components/Hero'
-import Achievements from '@/components/Achievements'
+import Link from 'next/link'
 import VideoRow from '@/components/VideoRow'
 import VideoModal from '@/components/VideoModal'
 import Services from '@/components/Services'
@@ -87,9 +87,6 @@ export default function Home() {
       {/* Hero Section */}
       <Hero headerVideo={videoData.headerVideo} />
 
-      {/* Achievement Banner */}
-      <Achievements />
-
       {/* Video Portfolio */}
       <section id="work" className="pt-8 pb-16">
         <VideoRow
@@ -103,6 +100,44 @@ export default function Home() {
           onVideoClick={(video) => handleVideoClick(video, true)}
           isShorts={true}
         />
+      </section>
+
+      <section className="bg-film-dark px-6 py-16 md:py-24" aria-labelledby="production-brief">
+        <div className="mx-auto max-w-6xl grid gap-10 lg:grid-cols-2">
+          <div>
+            <p className="heading-display text-film-gold tracking-widest mb-4">For producers and agencies</p>
+            <h2 id="production-brief" className="font-display text-white text-4xl md:text-5xl mb-6">
+              Filming in Bahrain from abroad
+            </h2>
+            <p className="text-film-light/80 leading-relaxed mb-6">
+              Need an interview in Manama for a film being edited overseas? Send us a frame from your
+              existing footage. We can match the camera angle, lighting and background, then record
+              the interview and supporting shots for your editor.
+            </p>
+            <Link href="/film-production-bahrain" className="text-film-gold underline underline-offset-4">
+              Plan your Bahrain shoot →
+            </Link>
+          </div>
+          <div className="space-y-6 text-film-light/80 leading-relaxed">
+            <div>
+              <h3 className="text-xl text-white mb-2">Interviews and company profiles</h3>
+              <p>Our kit includes four Sony α7S III cameras and prime lenses. For a{' '}
+                <Link href="/corporate-video-production" className="text-film-gold hover:underline">corporate film</Link>
+                {' '}or <Link href="/documentary-film-production" className="text-film-gold hover:underline">documentary</Link>,
+                choose camera originals for your team or a finished edit with voice-over.</p>
+            </div>
+            <div className="border-t border-white/10 pt-6">
+              <h3 className="text-xl text-white mb-2">Exhibitions and live events</h3>
+              <p>At the Bahrain Coffee Festival, two videographers worked alongside photographers and editors
+                over five days. For your event, share the programme so we can plan around talks,
+                stand visits and interviews that happen at the same time.</p>
+              <div className="mt-4 flex flex-wrap gap-5 text-film-gold">
+                <a href="https://www.youtube.com/watch?v=2GzlGqk-wdw" className="hover:underline">Watch an exhibition film ↗</a>
+                <Link href="/event-videography" className="hover:underline">Event coverage →</Link>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* Services Section */}

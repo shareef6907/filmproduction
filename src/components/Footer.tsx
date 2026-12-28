@@ -3,6 +3,8 @@
 import Link from 'next/link'
 
 const services = [
+  { name: 'Film production in Bahrain', href: '/' },
+  { name: 'Planning a shoot in Bahrain', href: '/film-production-bahrain' },
   { name: 'Corporate Video', href: '/corporate-video-production' },
   { name: 'Commercial Production', href: '/commercial-production' },
   { name: 'TV Commercials', href: '/tv-commercial-production' },

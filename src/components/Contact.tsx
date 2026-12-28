@@ -4,7 +4,8 @@ import Link from 'next/link'
 
 export default function Contact() {
   const whatsappNumber = '+97339007750'
-  const whatsappLink = `https://wa.me/${whatsappNumber.replace(/\D/g, '')}`
+  const brief = encodeURIComponent('I would like a quote for filming in Bahrain.\nCompany: \nShoot dates: \nLocation: \nDeliverables: ')
+  const whatsappLink = `https://wa.me/${whatsappNumber.replace(/\D/g, '')}?text=${brief}`
   const email = 'ceo@bahrainnights.com'
 
   return (
@@ -17,17 +18,16 @@ export default function Contact() {
       <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
         {/* Pre-title */}
         <p className="heading-display text-film-gold text-sm tracking-[0.3em] mb-4">
-          Ready to Start?
+          Project enquiries
         </p>
 
         {/* Main Heading */}
         <h2 className="font-display text-4xl md:text-6xl text-white mb-6 leading-tight">
-          Let&apos;s Create Something <span className="gold-text">Cinematic</span>
+          Request a <span className="gold-text">filming quote</span>
         </h2>
 
         <p className="text-film-light/70 text-lg max-w-2xl mx-auto mb-12">
-          Tell us about your project and let&apos;s bring your vision to life. 
-          We&apos;d love to hear from you.
+          Send your shoot dates, location in Bahrain and the films you need. If your editor is abroad, include the recording format and delivery deadline.
         </p>
 
         {/* Contact Options */}

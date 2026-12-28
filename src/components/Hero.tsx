@@ -30,7 +30,7 @@ export default function Hero({ headerVideo }: HeroProps) {
   }, [headerVideo])
 
   return (
-    <section className="relative h-screen w-full overflow-hidden">
+    <section className="relative min-h-[100svh] flex items-center justify-center py-20 w-full overflow-hidden">
       {/* Video Background or Gradient Animation */}
       {headerVideo ? (
         <video
@@ -57,7 +57,7 @@ export default function Hero({ headerVideo }: HeroProps) {
       <div className="absolute inset-0 bg-gradient-to-r from-film-black/80 via-transparent to-film-black/80" />
       
       {/* Content */}
-      <div className="relative z-10 h-full flex flex-col justify-center items-center text-center px-6">
+      <div className="relative z-10 w-full flex flex-col justify-center items-center text-center px-6">
         <div className="max-w-5xl mx-auto animate-fade-in-up">
           {/* Pre-title */}
           <p className="heading-display text-film-gold text-sm md:text-base tracking-[0.3em] mb-6">
@@ -66,12 +66,12 @@ export default function Hero({ headerVideo }: HeroProps) {
           
           {/* Main Title */}
           <h1 className="font-display text-5xl md:text-7xl lg:text-8xl text-white mb-6 leading-tight">
-            Film Production <span className="gold-text">Bahrain</span>
+            Film Production <span className="gold-text">in Bahrain</span>
           </h1>
           
           {/* Subtitle */}
           <p className="text-xl md:text-2xl text-film-light/80 max-w-3xl mx-auto mb-10 font-light">
-            Commercial-Grade Video Production for Brands That Demand More
+            A local crew for corporate films, documentaries and commercials. Book a shoot in Bahrain from anywhere in the world.
           </p>
           
           {/* CTAs */}
@@ -97,12 +97,6 @@ export default function Hero({ headerVideo }: HeroProps) {
           </div>
         </div>
         
-        {/* Scroll Indicator */}
-        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
-          <svg className="w-6 h-6 text-film-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-          </svg>
-        </div>
       </div>
     </section>
   )

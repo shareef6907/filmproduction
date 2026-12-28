@@ -5,7 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: ['/api/', '/_next/', '/admin/', '/*.json$'],
+      disallow: ['/api/', '/admin/', '/*.json$'],
     },
     sitemap: 'https://www.filmproductionbahrain.com/sitemap.xml',
   }

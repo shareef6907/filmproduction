@@ -2,19 +2,16 @@ import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.filmproductionbahrain.com'
-  const currentDate = new Date().toISOString()
 
   // Static pages
   const staticPages = [
     {
-      url: baseUrl,
-      lastModified: currentDate,
+      url: `${baseUrl}/`,
       changeFrequency: 'weekly' as const,
       priority: 1,
     },
     {
       url: `${baseUrl}/blog`,
-      lastModified: currentDate,
       changeFrequency: 'weekly' as const,
       priority: 0.8,
     },
@@ -55,7 +52,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'influencer-video-content',
   ].map((slug) => ({
     url: `${baseUrl}/${slug}`,
-    lastModified: currentDate,
     changeFrequency: 'monthly' as const,
     priority: 0.9,
   }))
@@ -67,7 +63,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'corporate-video-production-guide',
   ].map((slug) => ({
     url: `${baseUrl}/blog/${slug}`,
-    lastModified: currentDate,
     changeFrequency: 'monthly' as const,
     priority: 0.7,
   }))
