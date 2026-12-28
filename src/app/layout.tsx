@@ -6,10 +6,10 @@ import { GoogleAnalytics } from '@/components/GoogleAnalytics'
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.filmproductionbahrain.com'),
   title: {
-    default: 'Film Production Bahrain by Premiera Live | Commercial-Grade Video Production',
+    default: 'Film Production in Bahrain | Premiera Live',
     template: '%s | Film Production Bahrain'
   },
-  description: 'Commercial-grade video production for brands that demand more. Corporate videos, commercials, event coverage and wedding films in Bahrain.',
+  description: 'Hire a local film crew in Bahrain for corporate films, documentaries, interviews and exhibitions. Watch our work and request a quote for your shoot.',
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: '48x48' },
@@ -42,8 +42,8 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://www.filmproductionbahrain.com',
     siteName: 'Premiera Live',
-    title: 'Film Production Bahrain by Premiera Live | Commercial-Grade Video Production',
-    description: 'Commercial-grade video production for brands that demand more. Corporate videos, commercials, event coverage and wedding films in Bahrain.',
+    title: 'Film Production in Bahrain | Premiera Live',
+    description: 'Hire a local film crew in Bahrain for corporate films, documentaries, interviews and exhibitions. Watch our work and request a quote for your shoot.',
     images: [
       {
         url: '/og-image.jpg',
@@ -55,8 +55,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Film Production Bahrain by Premiera Live | Commercial-Grade Video Production',
-    description: 'Commercial-grade video production for brands that demand more. A Premiera Live company.',
+    title: 'Film Production in Bahrain | Premiera Live',
+    description: 'Hire a local film crew in Bahrain for corporate films, documentaries, interviews and exhibitions. Watch our work and request a quote for your shoot.',
     images: ['/og-image.jpg'],
   },
   robots: {
@@ -82,37 +82,25 @@ export const viewport: Viewport = {
   maximumScale: 5,
 }
 
-const localBusinessSchema = {
+const organizationSchema = {
   '@context': 'https://schema.org',
-  '@type': ['LocalBusiness', 'VideoProductionCompany'],
-  '@id': 'https://www.filmproductionbahrain.com',
+  '@type': 'Organization',
+  '@id': 'https://www.filmproductionbahrain.com/#organization',
   name: 'Premiera Live',
-  legalName: 'Bahrain Nights Premiera Live',
   alternateName: 'Film Production Bahrain',
   url: 'https://www.filmproductionbahrain.com',
   logo: 'https://www.filmproductionbahrain.com/logo-white.png',
   image: 'https://www.filmproductionbahrain.com/og-image.jpg',
-  description: 'Commercial-grade video production for brands that demand more. Corporate videos, commercials, event coverage and wedding films in Bahrain.',
+  description: 'Hire a local film crew in Bahrain for corporate films, documentaries, interviews and exhibitions. Watch our work and request a quote for your shoot.',
   address: {
     '@type': 'PostalAddress',
     addressCountry: 'BH',
     addressLocality: 'Manama',
     addressRegion: 'Capital Governorate',
   },
-  geo: {
-    '@type': 'GeoCoordinates',
-    latitude: 26.2235,
-    longitude: 50.5876,
-  },
   telephone: '+973-3900-7750',
-  email: 'hello@filmproductionbahrain.com',
-  priceRange: 'BD 300 - BD 10000+',
-  openingHours: 'Mo-Sa 09:00-18:00',
-  sameAs: [
-    'https://www.instagram.com/hdvideos',
-    'https://cinematicwebworks.com',
-    'https://bahrainnights.com',
-  ],
+  email: 'ceo@bahrainnights.com',
+  sameAs: ['https://www.instagram.com/hdvideos'],
   areaServed: [
     { '@type': 'Country', name: 'Bahrain' },
     { '@type': 'Country', name: 'Saudi Arabia' },
@@ -135,25 +123,6 @@ const localBusinessSchema = {
   },
 }
 
-const organizationSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'Organization',
-  name: 'Premiera Live',
-  legalName: 'Bahrain Nights Premiera Live',
-  url: 'https://www.filmproductionbahrain.com',
-  logo: 'https://www.filmproductionbahrain.com/logo-white.png',
-  sameAs: [
-    'https://cinematicwebworks.com',
-    'https://bahrainnights.com',
-    'https://www.instagram.com/hdvideos',
-  ],
-  member: [
-    { '@type': 'Organization', name: 'Cinematic Web Works', url: 'https://cinematicwebworks.com' },
-    { '@type': 'Organization', name: 'Bahrain Nights', url: 'https://bahrainnights.com' },
-    { '@type': 'Organization', name: 'Premiera Live', url: 'https://www.premieralive.com' },
-  ],
-}
-
 export default function RootLayout({
   children,
 }: {
@@ -165,12 +134,6 @@ export default function RootLayout({
         <link rel="manifest" href="/manifest.json" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(localBusinessSchema),
-          }}
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
