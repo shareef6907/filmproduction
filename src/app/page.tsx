@@ -18,6 +18,65 @@ interface Video {
   title: string
 }
 
+const companySchema = {
+  '@context': 'https://schema.org',
+  '@type': 'VideoProductionCompany',
+  '@id': 'https://www.filmproductionbahrain.com/#video-production-company',
+  name: 'Film Production Bahrain',
+  alternateName: 'Premiera Live',
+  url: 'https://www.filmproductionbahrain.com',
+  logo: 'https://www.filmproductionbahrain.com/logo-white.png',
+  image: 'https://www.filmproductionbahrain.com/og-image.jpg',
+  description:
+    'Film production company in Bahrain producing corporate films, brand films, documentaries, TV commercials, event videos and music videos, covering scripting, filming and post-production.',
+  parentOrganization: {
+    '@id': 'https://www.filmproductionbahrain.com/#organization',
+  },
+  address: {
+    '@type': 'PostalAddress',
+    addressCountry: 'BH',
+    addressLocality: 'Manama',
+    addressRegion: 'Capital Governorate',
+  },
+  telephone: '+973-3900-7750',
+  email: 'ceo@bahrainnights.com',
+  sameAs: ['https://www.instagram.com/hdvideos'],
+  areaServed: [
+    { '@type': 'Country', name: 'Bahrain' },
+    { '@type': 'Country', name: 'Saudi Arabia' },
+    { '@type': 'Country', name: 'United Arab Emirates' },
+    { '@type': 'Country', name: 'Qatar' },
+    { '@type': 'Country', name: 'Kuwait' },
+  ],
+  hasOfferCatalog: {
+    '@type': 'OfferCatalog',
+    name: 'Video Production Services',
+    itemListElement: [
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Video Production', url: 'https://www.filmproductionbahrain.com/video-production-bahrain' } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Film Production', url: 'https://www.filmproductionbahrain.com/film-production-bahrain' } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Corporate Video', url: 'https://www.filmproductionbahrain.com/corporate-video-production' } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Commercial Production', url: 'https://www.filmproductionbahrain.com/commercial-production' } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Event Videography', url: 'https://www.filmproductionbahrain.com/event-videography' } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Music Videos', url: 'https://www.filmproductionbahrain.com/music-video-production' } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Real Estate Tours', url: 'https://www.filmproductionbahrain.com/real-estate-video-tours' } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Restaurant Videos', url: 'https://www.filmproductionbahrain.com/food-and-restaurant-video' } },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Wedding Films', url: 'https://www.filmproductionbahrain.com/wedding-videography' } },
+    ],
+  },
+}
+
+const homeServiceSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name: 'Film Production Bahrain',
+  provider: {
+    '@id': 'https://www.filmproductionbahrain.com/#video-production-company',
+  },
+  areaServed: { '@type': 'Country', name: 'Bahrain' },
+  description:
+    'Video production company in Bahrain shooting corporate films, brand films, documentaries, TV commercials and event coverage with a local crew based in Manama.',
+}
+
 const fallbackData: VideoData = {
   mainVideos: [
     { id: 'ne15w87EA4Q', title: 'Luxury Resort | Brand Film', order: 1 },
@@ -84,6 +143,15 @@ export default function Home() {
 
   return (
     <main className="min-h-screen bg-film-black">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(companySchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeServiceSchema) }}
+      />
+
       {/* Hero Section */}
       <Hero headerVideo={videoData.headerVideo} />
 
